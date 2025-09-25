@@ -1,0 +1,3 @@
+exec > "results/star/SRR8571929__STARtmp/tmp.fifo.read2"
+echo FILE 0
+zcat      "results/fastqc_trimmed/SRR8571929_2.trim.fastq.gz"
